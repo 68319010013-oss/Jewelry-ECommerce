@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Jewelry E-Commerce",
+    "slug": "jewelry-ecommerce",
+    "scheme": "jewelry",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": false }
+  }
+}
